@@ -1,16 +1,41 @@
-## Hi there 👋
+# Olá, eu sou Ricardo Ribeiro! 👋
 
-<!--
-**RicardoRibeiroOliveira/RicardoRibeiroOliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor Júnior | C# · .NET · Vue.js · APIs REST**
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ricardo%20Ribeiro-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-ribeiro-oliveira/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim
+
+Atuo como Desenvolvedor Júnior na Gway Sistemas, trabalhando com aplicações web e integração de APIs. Minha trajetória começou no suporte técnico, onde adquiri experiência com diagnóstico de problemas, bancos de dados e regras de negócio. Em novembro de 2026, passei a integrar a equipe de desenvolvimento.
+
+Concluí as atividades acadêmicas de **Análise e Desenvolvimento de Sistemas na FATEC Itapetininga**, incluindo a defesa do TCC, e aguardo a colação de grau. Também tenho formação técnica em Informática pelo IFSP.
+
+## Tecnologias e ferramentas
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D) ![APIs REST](https://img.shields.io/badge/APIs-REST-00796B?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+| Área | Tecnologias e experiências |
+| :--- | :--- |
+| Backend | C#, .NET e APIs REST |
+| Frontend | Vue.js |
+| Banco de dados | SQL e Firebird |
+| Ferramentas | Git, GitHub, Visual Studio e VS Code |
+
+## Projetos
+
+| Projeto | Descrição |
+| :--- | :--- |
+| **SISFAE** | Meu trabalho de conclusão de curso na FATEC. Documentação e versão pública em preparação. |
+| [**AFIN**](https://github.com/RicardoRibeiroOliveira/AFIN) | Projeto acadêmico de aplicativo para organização financeira, com Flutter e SQLite. |
+
+Estou organizando meus projetos acadêmicos e pessoais para apresentar não apenas o código, mas também o problema, as decisões técnicas e as instruções de execução de cada solução.
+
+## O que estou aprofundando
+
+- Arquitetura de software e boas práticas de desenvolvimento.
+- APIs com ASP.NET Core, bancos de dados e testes automatizados.
+- Versionamento, integração contínua e documentação técnica.
+
+---
+
+📫 **Vamos conversar?** [Meu LinkedIn](https://www.linkedin.com/in/ricardo-ribeiro-oliveira/)
