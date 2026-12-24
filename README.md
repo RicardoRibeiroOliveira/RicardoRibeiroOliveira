@@ -25,7 +25,7 @@ Concluí as atividades acadêmicas de **Análise e Desenvolvimento de Sistemas n
 
 | Projeto | Descrição |
 | :--- | :--- |
-| **SISFAE** | Meu trabalho de conclusão de curso na FATEC. Documentação e versão pública em preparação. |
+| [**SISFAE**](https://github.com/RicardoRibeiroOliveira/SISFAE) | Meu TCC na FATEC: aplicativo em Flutter/Dart com Firebase, modos online e offline e documentação técnica. |
 | [**AFIN**](https://github.com/RicardoRibeiroOliveira/AFIN) | Projeto acadêmico de aplicativo para organização financeira, com Flutter e SQLite. |
 
 Estou organizando meus projetos acadêmicos e pessoais para apresentar não apenas o código, mas também o problema, as decisões técnicas e as instruções de execução de cada solução.
